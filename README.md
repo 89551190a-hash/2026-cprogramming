@@ -59,9 +59,11 @@ gcc -std=c11 -Wall -Wextra -pedantic main.c baseball.c -o number_baseball
 
 Windows PowerShell에서는 출력 파일을 `number_baseball.exe`로 지정한 뒤 `.\number_baseball.exe`로 실행한다. 입력은 `123` 또는 `1 2 3`처럼 세 숫자를 쓰고 Enter를 누르면 된다.
 
-![3스트라이크로 정답을 맞힌 실행 결과](images/win.png)
+![3스트라이크로 정답을 맞힌 실행 결과]<img width="970" height="424" alt="image" src="https://github.com/user-attachments/assets/f648b21c-9c9b-435d-b1fd-72d0c72aca20" />
 
-![잘못된 입력에도 추측 횟수가 유지되는 실행 결과](images/invalid.png)
+
+![잘못된 입력에도 추측 횟수가 유지되는 실행 결과]<img width="976" height="448" alt="image" src="https://github.com/user-attachments/assets/9f836a4f-b454-422e-b443-57a6e9260db5" />
+
 
 이미지는 GCC로 빌드한 프로그램의 실제 테스트 출력을 옮긴 것이다.
 
